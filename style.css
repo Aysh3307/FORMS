@@ -1,0 +1,57 @@
+body{
+    background-color: pink;
+}
+h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    
+}
+table{
+    border: 3px solid #000000;
+
+    margin: 100px auto;
+    width: 400px;
+    justify-content: space-between;
+    
+
+    
+}
+button:hover{
+    background-color:black;
+    color: white;
+    
+    
+}
+td{
+    padding: 5px;
+    
+}
+ 
+button{
+
+    padding: 8px 20px;
+    background-color: darkblue;
+    color: white;
+    border: none;
+    cursor:pointer;
+    
+}
+
+/* input,select, textarea{
+    
+    margin-left: 5px;
+
+} */
+
+      input{
+        margin-left:3px ;
+      }
+      
+      
+
+
+      
+  
+  
+
+    
